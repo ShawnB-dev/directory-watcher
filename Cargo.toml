@@ -1,0 +1,9 @@
+[package]
+name = "directory-watcher"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+clap = { version = "4.5", features = ["derive"] }
+notify = "6.1"
